@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>Projects using Java, JavaScript, HTML, CSS, and Arduino, focusing on improving my full-stack and hardware skills.<br><br>👯 I’m looking to collaborate on<br>Beginner–to–intermediate web development projects, fun Java apps, or creative Arduino ideas.<br><br>🤝 I’m looking for help with<br>Improving my SQL skills and learning best practices for database design and queries.<br><br>🌱 I’m currently learning<br>SQL (databases, queries, and optimization).<br><br>💬 Ask me about<br>Java basics, front-end development, Arduino projects, or playing guitar 🎸.<br><br>⚡ Fun fact<br>I play guitar and I’m officially the funniest person in class 😎.
+🔭 I’m currently working on<br>Projects using C++, Java, JavaScript, HTML, CSS, and Arduino, focusing on improving my full-stack and hardware skills.<br><br>👯 I’m looking to collaborate on<br>Beginner–to–intermediate web development projects, fun Java apps, or creative Arduino ideas.<br><br>🤝 I’m looking for help with<br>Improving my SQL skills and learning best practices for database design and queries.<br><br>🌱 I’m currently learning<br>SQL (databases, queries, and optimization).<br><br>💬 Ask me about<br>Java basics, front-end development, Arduino projects, or playing guitar 🎸.<br><br>⚡ Fun fact<br>I play guitar and I’m officially the funniest person in class 😎.
 
 
 ## 🌐 Socials:
