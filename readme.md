@@ -1,7 +1,6 @@
 <h1 align="center">Hi, I'm Aarush Nandi</h1>
 <h3 align="center">A passionate AI and backend developer from India.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aarushnandi292-web&label=Profile%20views&color=0e75b6&style=flat" alt="aarushnandi292-web" /> </p>
 
 - 🔭 I’m currently working on **my AI and robotics skills.**
 
