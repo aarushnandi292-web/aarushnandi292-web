@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=aarushnandi292-web&label=Profile%20views&color=0e75b6&style=flat" alt="aarushnandi292-web" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aarushnandi292-web" alt="aarushnandi292-web" /></a> </p>
-
 - 🔭 I’m currently working on **my AI and robotics skills.**
 
 - 🌱 I’m currently learning **C++ and AI coding in Python.**
