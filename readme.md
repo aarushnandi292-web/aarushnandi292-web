@@ -16,7 +16,7 @@
 
 - 📫 How to reach me -- aarushnandi292@gmail.com **aarushnandi292@gmail.com**
 
-- ⚡ Fun fact **I can play the guitar and also play football! I also HATE geography class.**
+- ⚡ Fun fact **I can play the guitar and also play football I also HATE geography class.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
